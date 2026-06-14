@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "891941114698",
+    "project_id": "farmguardai-80852",
+    "storage_bucket": "farmguardai-80852.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891941114698:android:43778ccb1454b1c69067b3",
+        "android_client_info": {
+          "package_name": "com.example.farmguardai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTvyih7rjV9vvhYhvAI780dpHyMx19pvo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
