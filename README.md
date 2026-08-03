@@ -1,24 +1,20 @@
-# 🌱 Smart Farm Assistant
+# 🌱 FarmGuardAI
 
 ## 📌 Overview
-Smart Farm Assistant is an AI-powered mobile application designed to support farmers in making better agricultural decisions. The app helps users diagnose livestock conditions, choose suitable crops, and get real-time farming advice using artificial intelligence.
+FarmGuardAI is an AI-powered mobile application designed to support farmers in making better agricultural decisions. The app helps users diagnose livestock conditions, choose suitable crops, and get real-time farming advice using artificial intelligence.
 
 ---
 
 ## 🚜 Problem
-Farmers often face challenges such as:
-
-- Lack of quick access to expert agricultural advice  
-- Difficulty identifying livestock diseases early  
-- Uncertainty in selecting the right crops based on climate and soil  
-- Limited digital tools in rural areas  
-
-These issues can lead to productivity loss, disease spread, and financial damage.
+ Crop and livestock diseases are often detected too late.
+• Access to agricultural and veterinary experts is limited.
+• Farm records are not always documented clearly.
+• Productivity losses and disease spread can increase quickly.
 
 ---
 
 ## 💡 Solution
-Smart Farm Assistant provides a simple and accessible solution by integrating AI into farming workflows. It delivers instant recommendations and guidance based on user input.
+FarmGuardAI provides a simple and accessible solution by integrating AI into farming workflows. It delivers instant recommendations and guidance based on user input.
 
 ---
 
@@ -28,14 +24,14 @@ The app uses **Google Gemini AI API** to:
 - Analyze livestock symptoms  
 - Provide possible diagnoses and risk levels  
 - Suggest treatment steps  
-- Recommend suitable crops based on environmental inputs  
+- Plant disease detection from leaf images  
 - Answer user questions through a smart chat assistant  
 
 ---
 
 ## ✨ Features
 - 🐄 Livestock Disease Diagnosis  
-- 🌾 Crop Recommendation System  
+- 🌾 Plant Disease Detection  
 - 💬 AI Chat Assistant for farming advice  
 - 📱 Simple and user-friendly interface  
 - 🔐 Firebase Authentication (login/register)  
@@ -71,15 +67,13 @@ This project contributes to:
 ---
 
 ## 👨‍💻 Team
-- Project Name: Smart Farm Assistant  
-- Team: [Your Team Name]  
+- Project Name: FarmGuardAI  
+- Team: Mohammed Nasser Salem Mino
 
 ---
 
 ## 📎 Demo
-(Add screenshots or demo video here)
+( https://drive.google.com/drive/u/0/mobile/folders/1h_xYueVY3UjBfO9mrxOtctKdX5s2s6Tl?usp=sharing )
 
 ---
 
-## 📌 Note
-This project is built as part of an innovation competition and aims to provide practical AI solutions for agriculture.
